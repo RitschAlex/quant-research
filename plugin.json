@@ -1,0 +1,12 @@
+{
+  "name": "quant-research",
+  "displayName": "Quantitative Research",
+  "version": "1.0.0",
+  "description": "Systematic trading research, backtest auditing, statistical falsification, portfolio sizing, and live-execution reconciliation.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Evaluate this trading hypothesis for statistical edge, transaction costs, and overfitting",
+    "Audit my backtest code for look-ahead bias, Sharpe/MDD bugs, and cost realism",
+    "Reconcile these live fills against backtest expectations and check portfolio sizing"
+  ]
+}
